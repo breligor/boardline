@@ -4,61 +4,8 @@
     "id": "a9173a85-3fc0-424c-84f0-defa632481e4",
     "name": "Брест — Тересполь"
   },
-  "updatedAt": "2026-12-06T21:27:06.559Z",
+  "updatedAt": "2026-12-07T02:48:34.579Z",
   "snapshots": [
-    {
-      "collectedAt": "2026-09-07T23:42:21.732Z",
-      "checkpointId": "a9173a85-3fc0-424c-84f0-defa632481e4",
-      "queueLength": 656,
-      "queueChange": -58,
-      "statistics": {
-        "carLastHour": 28,
-        "carLastDay": 548,
-        "averagePerHour24": 22.83
-      },
-      "registrationsObservedLastHour": 2,
-      "estimatedRegistrationsLastHour": null,
-      "collectionIntervalHours": 2.305,
-      "registrationsObservedSincePrevious": 11,
-      "estimatedRegistrationsSincePrevious": 0,
-      "queueComposition": {
-        "statusCounts": {
-          "2": 641,
-          "3": 15
-        },
-        "typeQueueCounts": {
-          "3": 656
-        },
-        "withOrderId": 641,
-        "withoutOrderId": 15
-      },
-      "freshness": "fresh",
-      "warnings": [],
-      "queueTiming": {
-        "oldestRegistrationAt": "2026-09-06T09:21:43.000Z",
-        "newestRegistrationAt": "2026-09-07T23:14:00.000Z",
-        "latestChangedAt": "2026-09-07T23:38:04.000Z",
-        "medianWaitingHours": 17.84
-      },
-      "source": {
-        "statistics": {
-          "state": "ok",
-          "hash": "e34b21920a72ccae",
-          "repeatCount": 1,
-          "responseDate": "Mon, 07 Sep 2026 23:42:23 GMT",
-          "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
-          "age": null
-        },
-        "monitoring": {
-          "state": "ok",
-          "hash": "6700604a0fa8be1b",
-          "repeatCount": 1,
-          "responseDate": "Mon, 07 Sep 2026 23:42:23 GMT",
-          "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
-          "age": null
-        }
-      }
-    },
     {
       "collectedAt": "2026-09-08T04:10:00.617Z",
       "checkpointId": "a9173a85-3fc0-424c-84f0-defa632481e4",
@@ -21641,6 +21588,58 @@
           "hash": "37ddf516b4b17999",
           "repeatCount": 102,
           "responseDate": "Sun, 06 Dec 2026 21:27:07 GMT",
+          "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+          "age": null
+        }
+      }
+    },
+    {
+      "collectedAt": "2026-12-07T02:48:34.579Z",
+      "checkpointId": "a9173a85-3fc0-424c-84f0-defa632481e4",
+      "queueLength": 0,
+      "queueChange": 0,
+      "statistics": {
+        "carLastHour": 33,
+        "carLastDay": 547,
+        "averagePerHour24": 22.79
+      },
+      "registrationsObservedLastHour": 0,
+      "estimatedRegistrationsLastHour": null,
+      "collectionIntervalHours": null,
+      "registrationsObservedSincePrevious": null,
+      "estimatedRegistrationsSincePrevious": null,
+      "queueComposition": {
+        "statusCounts": {},
+        "typeQueueCounts": {},
+        "withOrderId": 0,
+        "withoutOrderId": 0
+      },
+      "freshness": "possibly_stale",
+      "warnings": [
+        "В monitoring-new нет времени последнего изменения; свежесть нельзя подтвердить.",
+        "Ответ monitoring-new повторился без изменений не менее трёх раз."
+      ],
+      "queueTiming": {
+        "oldestRegistrationAt": null,
+        "newestRegistrationAt": null,
+        "latestChangedAt": null,
+        "medianWaitingHours": null
+      },
+      "vehicleTimeline": [],
+      "source": {
+        "statistics": {
+          "state": "ok",
+          "hash": "05e7f042b705b602",
+          "repeatCount": 1,
+          "responseDate": "Mon, 07 Dec 2026 02:48:35 GMT",
+          "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+          "age": null
+        },
+        "monitoring": {
+          "state": "ok",
+          "hash": "37ddf516b4b17999",
+          "repeatCount": 103,
+          "responseDate": "Mon, 07 Dec 2026 02:48:35 GMT",
           "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
           "age": null
         }
