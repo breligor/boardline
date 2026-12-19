@@ -4,61 +4,8 @@
     "id": "a9173a85-3fc0-424c-84f0-defa632481e4",
     "name": "Брест — Тересполь"
   },
-  "updatedAt": "2026-12-19T20:09:39.386Z",
+  "updatedAt": "2026-12-19T23:21:38.112Z",
   "snapshots": [
-    {
-      "collectedAt": "2026-09-20T21:23:23.187Z",
-      "checkpointId": "a9173a85-3fc0-424c-84f0-defa632481e4",
-      "queueLength": 709,
-      "queueChange": -11,
-      "statistics": {
-        "carLastHour": 23,
-        "carLastDay": 490,
-        "averagePerHour24": 20.42
-      },
-      "registrationsObservedLastHour": 14,
-      "estimatedRegistrationsLastHour": null,
-      "collectionIntervalHours": 2.393,
-      "registrationsObservedSincePrevious": 48,
-      "estimatedRegistrationsSincePrevious": 12,
-      "queueComposition": {
-        "statusCounts": {
-          "2": 699,
-          "3": 10
-        },
-        "typeQueueCounts": {
-          "3": 709
-        },
-        "withOrderId": 699,
-        "withoutOrderId": 10
-      },
-      "freshness": "fresh",
-      "warnings": [],
-      "queueTiming": {
-        "oldestRegistrationAt": "2026-09-20T07:14:31.000Z",
-        "newestRegistrationAt": "2026-09-20T21:11:38.000Z",
-        "latestChangedAt": "2026-09-20T21:14:05.000Z",
-        "medianWaitingHours": 8.36
-      },
-      "source": {
-        "statistics": {
-          "state": "ok",
-          "hash": "6935bc8f3dd7897d",
-          "repeatCount": 1,
-          "responseDate": "Sun, 20 Sep 2026 21:23:23 GMT",
-          "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
-          "age": null
-        },
-        "monitoring": {
-          "state": "ok",
-          "hash": "8b5e036888160811",
-          "repeatCount": 1,
-          "responseDate": "Sun, 20 Sep 2026 21:23:23 GMT",
-          "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
-          "age": null
-        }
-      }
-    },
     {
       "collectedAt": "2026-09-20T23:24:52.910Z",
       "checkpointId": "a9173a85-3fc0-424c-84f0-defa632481e4",
@@ -18082,7 +18029,6 @@
         "latestChangedAt": null,
         "medianWaitingHours": null
       },
-      "vehicleTimeline": [],
       "source": {
         "statistics": {
           "state": "ok",
@@ -18799,6 +18745,58 @@
           "hash": "37ddf516b4b17999",
           "repeatCount": 13,
           "responseDate": "Sat, 19 Dec 2026 20:09:40 GMT",
+          "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+          "age": null
+        }
+      }
+    },
+    {
+      "collectedAt": "2026-12-19T23:21:38.112Z",
+      "checkpointId": "a9173a85-3fc0-424c-84f0-defa632481e4",
+      "queueLength": 0,
+      "queueChange": 0,
+      "statistics": {
+        "carLastHour": 10,
+        "carLastDay": 380,
+        "averagePerHour24": 15.83
+      },
+      "registrationsObservedLastHour": 0,
+      "estimatedRegistrationsLastHour": null,
+      "collectionIntervalHours": null,
+      "registrationsObservedSincePrevious": null,
+      "estimatedRegistrationsSincePrevious": null,
+      "queueComposition": {
+        "statusCounts": {},
+        "typeQueueCounts": {},
+        "withOrderId": 0,
+        "withoutOrderId": 0
+      },
+      "freshness": "possibly_stale",
+      "warnings": [
+        "В monitoring-new нет времени последнего изменения; свежесть нельзя подтвердить.",
+        "Ответ monitoring-new повторился без изменений не менее трёх раз."
+      ],
+      "queueTiming": {
+        "oldestRegistrationAt": null,
+        "newestRegistrationAt": null,
+        "latestChangedAt": null,
+        "medianWaitingHours": null
+      },
+      "vehicleTimeline": [],
+      "source": {
+        "statistics": {
+          "state": "ok",
+          "hash": "1c73ea4e5084a60d",
+          "repeatCount": 1,
+          "responseDate": "Sat, 19 Dec 2026 23:21:39 GMT",
+          "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+          "age": null
+        },
+        "monitoring": {
+          "state": "ok",
+          "hash": "37ddf516b4b17999",
+          "repeatCount": 14,
+          "responseDate": "Sat, 19 Dec 2026 23:21:39 GMT",
           "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
           "age": null
         }
